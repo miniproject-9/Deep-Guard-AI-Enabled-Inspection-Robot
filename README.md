@@ -8,6 +8,14 @@ Deep Guard is an AI-enabled mobile inspection unit developed to support safer an
 
 The system uses the YOLOv8 object detection model for crack detection and sensor-based monitoring for environmental parameters.
 
+## Prototype
+
+![Deep Guard Prototype](images/deep-guard-prototype.webp)
+
+The prototype integrates a mobile inspection platform with onboard
+electronics, camera-based monitoring and environmental sensors
+for tunnel inspection applications.
+
 ## Problem Statement
 
 Manual inspection of tunnels and underground infrastructure can be time-consuming and may expose inspection personnel to hazardous environments.
